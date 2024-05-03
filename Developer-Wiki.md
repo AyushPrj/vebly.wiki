@@ -3,7 +3,8 @@ Welcome to the Vebly wiki!
 # Developers
 At Vebly, we value the feedback and contributions from our community. To ensure a seamless and collaborative experience, we encourage users to open GitHub issues for reporting bugs, suggesting new features, or proposing improvements to the platform. To help you contextualize the system, we have included a system diagram:
 
-![System Diagram](https://imgur.com/a/fx4klQ1)
+![Screenshot 2024-05-02 at 11 22 20 PM](https://github.com/AyushPrj/vebly/assets/69159222/d821840d-647e-461d-8ce5-6975136b70af)
+
 
 Additionally, here's how you can effectively utilize GitHub issues with Vebly:
 
